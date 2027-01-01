@@ -1,0 +1,19 @@
+# Experiment state and private files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.netrc
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+wandb/
+cache/
+local_datasets/
+demo_images/
+outputs/predictions/
+*test_predictions.csv
+custom_image_model_comparison.csv
+*.zip
+.DS_Store
