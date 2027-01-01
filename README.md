@@ -60,7 +60,13 @@ USE_WANDB = False
 These results measure agreement with the dataset annotations on one split and seed. They cannot establish someone’s identity, self-described gender or ancestry. The public files exclude face images, per-image predictions, private run logs and account links. Training can produce per-image predictions locally. Keep those files private and clear notebook outputs before sharing. W&B logging and the custom image demo are off by default.
 
 ---
+---
+##  Team Memmber
+https://github.com/arastoo83
 
+https://github.com/mojtabaKhaleghi12
+
+---
 <a name="persian"></a>
 
 <div dir="rtl" lang="fa">
@@ -130,5 +136,10 @@ USE_WANDB = False
 ### تفسیر نتایج و حریم خصوصی
 
 این اعداد میزان تطابق با برچسب‌های مجموعه‌داده را در یک تقسیم‌بندی و با یک بذر تصادفی نشان می‌دهند. از روی آن‌ها نمی‌توان دربارهٔ هویت، هویت جنسیتی یا تبار افراد نتیجه‌گیری کرد. نسخهٔ عمومی شامل تصاویر چهره، پیش‌بینی‌های تک‌تصویر، لاگ‌های خصوصی یا لینک حساب‌های کاربری نیست. اجرای محلی ممکن است برای هر تصویر فایل پیش‌بینی تولید کند. این داده‌ها را خصوصی نگه دارید و پیش از اشتراک‌گذاری، خروجی سلول‌ها را پاک کنید. ثبت آنلاین در W&B و آزمایش روی تصویر شخصی به‌صورت پیش‌فرض غیرفعال‌اند.
+##  اعضا تیم
+https://github.com/arastoo83
 
+https://github.com/mojtabaKhaleghi12
+
+---
 </div>
